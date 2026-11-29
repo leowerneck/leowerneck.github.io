@@ -115,8 +115,8 @@ analytics:
 author:
   name             : "Leo Werneck, Ph.D."
   avatar           : "/assets/images/LeoWebsite.jpg"
-  bio              : "Computational Astrophysicist<br/>Research Software Developer"
-  location         : "Moscow, ID"
+  bio              : "Senior Research Software Engineer"
+  location         : "Princeton, NJ"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
@@ -126,7 +126,7 @@ author:
       url: "https://github.com/leowerneck"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/leonardo-rosa-werneck-487385321/"
+      url: "https://www.linkedin.com/in/leowerneck/"
 
 # Site Footer
 footer:
@@ -136,7 +136,7 @@ footer:
       url: "https://github.com/leowerneck"
     - label: ""
       icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/leonardo-rosa-werneck-487385321/"
+      url: "https://www.linkedin.com/in/leowerneck/"
 
 # Reading Files
 include:
